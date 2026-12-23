@@ -6,7 +6,7 @@ jobs:
   use-action:
     runs-on: ubuntu-latest
     steps:
-      - uses: - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
       - uses: HowClaw2/demo-action@c4ad91d7b704a5bc92e3720578b6feadac22aced
         env:
           DEMO_SECRET: ${{ secrets.DEMO_SECRET }}
